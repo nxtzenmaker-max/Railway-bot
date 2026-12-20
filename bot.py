@@ -19,11 +19,11 @@ apihelper.ENABLE_MIDDLEWARE = True
 # ==========================================
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8770374743:AAGLiZHubwbOEloSkPHXeQuRJqQJBvyWsH8")
-ADMIN_ID = int(os.getenv("ADMIN_ID", "8918073744"))
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8503517286:AAGMKnPMmAB0aBih4tePgM85FngUyyzAap8")
+ADMIN_ID = int(os.getenv("ADMIN_ID", "8321630022"))
 INTERNAL_REPO = os.getenv("REPO_NAME", "dhannik52-dev/ubuntu")
-DEFAULT_SSH_USER = os.getenv("DEFAULT_SSH_USER", "ipx")
-DEFAULT_SSH_PASS = os.getenv("DEFAULT_SSH_PASS", "D1H2A3N4@1")
+DEFAULT_SSH_USER = os.getenv("DEFAULT_SSH_USER", "urzeno")
+DEFAULT_SSH_PASS = os.getenv("DEFAULT_SSH_PASS", "DEFAULTUSER@1")
 BANNER_IMAGE_PATH = "/home/ipx/railway-vps-bot/bot_avatar.jpg"
 DB_FILE = "/home/ipx/railway-vps-bot/database.db"
 
