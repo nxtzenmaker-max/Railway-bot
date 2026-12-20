@@ -27,7 +27,7 @@ DEFAULT_SSH_PASS = os.getenv("DEFAULT_SSH_PASS", "DEFAULTUSER@1")
 BANNER_IMAGE_PATH = "/home/ipx/railway-vps-bot/bot_avatar.jpg"
 DB_FILE = "/home/ipx/railway-vps-bot/database.db"
 
-FORCE_CHANNEL_USERNAME = os.getenv("FORCE_CHANNEL", "DKEARNING3")
+FORCE_CHANNEL_USERNAME = os.getenv("FORCE_CHANNEL", "nomethod1")
 FORCE_CHANNEL_URL = f"https://t.me/{FORCE_CHANNEL_USERNAME}"
 
 POINTS_PER_REFERRAL = 1
